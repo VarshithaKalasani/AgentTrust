@@ -1,0 +1,11 @@
+# Demo script (about 4 minutes)
+0. Settings > Reset demo data.
+1. Problem: agents must prove who they are and earn trust. (20 s)
+2. Agent Network: capability, owner, permission, score, history. (30 s)
+3. Task Workspace: start the damaged-product ticket. Point out rankings, rejected candidates, three agents, verified result. (60 s)
+4. Attack Lab, impersonation: forged signature, attacker penalised, victim untouched. (25 s)
+5. Fake reviews: non-participant, same-owner, missing task, duplicate. (30 s)
+6. Bad work: wrong policy rejected, retry succeeds. (30 s)
+7. Start another task and press Stop task. (20 s)
+8. Trust Center and Audit Logs: history and reasons. (20 s)
+9. Close with limitations: server-held keys, no login, owner collusion. (15 s)
